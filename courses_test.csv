@@ -1,0 +1,147 @@
+SUBJ,CRSE NUM,SEC,CRN,Schedule Type Code,Campus Code,Title Short Desc,Instruction Mode Desc,Meeting Type Codes,Meet Days,Begin Time,End Time,Meet Start,Meet End,BLDG,RM,Actual Enrollment,Primary Instructor First Name,Primary Instructor Last Name,Primary Instructor Email,College
+CS,107,01,40427,L,M,Creative Coding and AI,In-Person,IP,MW,1115,1300,8/19/25,12/3/25,HR,148,21,David,Wolber,wolberd@usfca.edu,SC
+CS,107,02,40428,L,M,Creative Coding and AI,In-Person,IP,MW,1830,2015,8/19/25,12/3/25,HR,148,30,Andrew,Rothman,asrothman1@usfca.edu,SC
+CS,110,01,40430,L,M,Intro to Computer Science,In-Person,IP,MW,1645,1825,8/19/25,12/3/25,HR,148,28,Andrew,Rothman,asrothman1@usfca.edu,SC
+CS,110,02,40431,L,M,Intro to Computer Science,In-Person,IP,TR,0955,1140,8/19/25,12/2/25,LS,307,16,Kelsey,Urgo,kurgo@usfca.edu,SC
+CS,110,03,40432,L,M,Intro to Computer Science,In-Person,IP,TR,1440,1625,8/19/25,12/2/25,LS,G12,18,Julia,Nolfo,jmnolfo@usfca.edu,SC
+CS,110,04,40433,L,M,Intro to Computer Science,In-Person,IP,TR,1630,1820,8/19/25,12/2/25,LS,G12,20,Julia,Nolfo,jmnolfo@usfca.edu,SC
+CS,111,01,40434,L,M,Foundations of Program Design,In-Person,IP,MW,1210,1355,8/19/25,12/3/25,LS,307,25,Edward,Rees,erees@usfca.edu,SC
+CS,111,02,40435,L,M,Foundations of Program Design,In-Person,IP,MW,1415,1600,8/19/25,12/3/25,LS,G12,19,Edward,Rees,erees@usfca.edu,SC
+CS,112,01,40436,L,M,OOP and Data Structure,In-Person,IP,TR,0955,1140,8/19/25,12/2/25,LS,G12,18,Alark,Joshi,apjoshi@usfca.edu,SC
+CS,112,02,40437,L,M,OOP and Data Structure,In-Person,IP,TR,1245,1430,8/19/25,12/2/25,LS,G12,20,Alark,Joshi,apjoshi@usfca.edu,SC
+CS,221,01,40438,L,M,C and Systems Programming,In-Person,IP,MW,0920,1105,8/19/25,12/3/25,HR,148,24,Paul,Haskell,phaskell@usfca.edu,SC
+CS,221,02,40439,L,M,C and Systems Programming,In-Person,IP,MW,1310,1455,8/19/25,12/3/25,HR,148,25,Paul,Haskell,phaskell@usfca.edu,SC
+CS,245,02,41734,L,M,Int. Data Structures and Algs,Hybrid,IP,MW,1145,1250,8/19/25,12/3/25,MH,122,19,Eunjin,Jung,ejung2@usfca.edu,SC
+CS,245,02,41734,L,M,Int. Data Structures and Algs,Hybrid,RE,F,1145,1250,8/19/25,11/28/25,ONL,ONL,19,Eunjin,Jung,ejung2@usfca.edu,SC
+CS,245,03,40442,L,M,Int. Data Structures and Algs,In-Person,IP,MWF,1145,1250,8/19/25,12/3/25,MH,129,20,David-Guy,Brizan,dgbrizan@usfca.edu,SC
+CS,256,01,40443,L,M,Career Prep,In-Person,IP,R,1830,2015,8/19/25,11/27/25,LS,307,11,Jon,Rahoi,jsrahoi@usfca.edu,SC
+CS,272,01,40444,L,M,Software Development,In-Person,IP,TR,0800,0945,8/19/25,12/2/25,HR,148,20,Philip,Peterson,phpeterson@usfca.edu,SC
+CS,272,02,40445,L,M,Software Development,In-Person,IP,TR,1440,1625,8/19/25,12/2/25,HR,148,25,Philip,Peterson,phpeterson@usfca.edu,SC
+CS,272L,01,40469,B,M,Software Development Lab,In-Person,IP,W,1300,1430,8/19/25,12/3/25,ED,104,25,Philip,Peterson,phpeterson@usfca.edu,SC
+CS,272L,02,40470,B,M,Software Development Lab,In-Person,IP,W,1455,1625,8/19/25,12/3/25,ED,104,20,Philip,Peterson,phpeterson@usfca.edu,SC
+CS,315,01,40446,L,M,Computer Architecture,In-Person,IP,TR,0800,0945,8/19/25,12/2/25,LS,307,20,Gregory,Benson,benson@usfca.edu,SC
+CS,315,02,40447,L,M,Computer Architecture,In-Person,IP,TR,1440,1625,8/19/25,12/2/25,LS,307,25,Gregory,Benson,benson@usfca.edu,SC
+CS,315L,01,40471,B,M,Laboratory,In-Person,IP,W,1645,1815,8/19/25,12/3/25,LS,307,25,Gregory,Benson,benson@usfca.edu,SC
+CS,315L,02,40472,B,M,Laboratory,In-Person,IP,W,1825,1955,8/19/25,12/3/25,LS,307,20,Gregory,Benson,benson@usfca.edu,SC
+CS,326,01,41731,L,M,Operating Systems,In-Person,IP,MW,0955,1140,8/19/25,12/3/25,LS,307,32,Matthew,Malensek,mmalensek@usfca.edu,SC
+CS,326L,01,41732,B,M,Laboratory,In-Person,IP,M,1230,1400,8/19/25,12/1/25,LS,G12,32,Matthew,Malensek,mmalensek@usfca.edu,SC
+CS,345,01,40448,L,M,Prog Language Paradigms,In-Person,IP,MWF,0915,1020,8/19/25,12/3/25,LM,352,25,Kristin,Jones,kjones12@usfca.edu,SC
+CS,345,02,40449,L,M,Prog Language Paradigms,In-Person,IP,TR,1440,1625,8/19/25,12/2/25,ED,006,20,Mehmet,Emre,memre@usfca.edu,SC
+CS,362,01,40450,L,M,Foundations of AI,In-Person,IP,MWF,1030,1135,8/19/25,12/3/25,MH,129,19,David-Guy,Brizan,dgbrizan@usfca.edu,SC
+CS,386,03,41787,L2,M,SpTp: Game Dev with Unity,In-Person,IP,R,1635,1820,8/19/25,11/27/25,HR,148,15,Theodore,Bisson,tabisson@usfca.edu,SC
+CS,463,01,41733,L,M,Foundations of ML,In-Person,IP,TR,1245,1430,8/19/25,12/2/25,LS,307,24,Kelsey,Urgo,kurgo@usfca.edu,SC
+CS,486,01,42196,L,M,SpTp: Natural Language Process,In-Person,IP,MWF,1145,1250,8/19/25,12/3/25,LM,244B,10,Kristin,Jones,kjones12@usfca.edu,SC
+CS,486,02,42197,L2,M,SpTp: Program Synthesis,In-Person,IP,TR,1635,1820,8/19/25,12/2/25,LS,307,5,Mehmet,Emre,memre@usfca.edu,SC
+CS,486,06,41785,L,M,SpTp: Ethical Trustworthy AI,In-Person,IP,TR,1245,1430,8/19/25,9/10/25,LM,350,15,Dragutin,Petkovic,dpetkovic@usfca.edu,SC
+CS,486,06,41785,L,M,SpTp: Ethical Trustworthy AI,In-Person,IP,TR,1245,1430,9/11/25,12/2/25,LME,1225,15,Dragutin,Petkovic,dpetkovic@usfca.edu,SC
+CS,490,01,40454,L,M,Senior Team Project,In-Person,IP,MW,1645,1825,8/19/25,12/3/25,CO,106,25,Paul,Haskell,phaskell@usfca.edu,SC
+CS,490,02,40455,L,M,Senior Team Project,In-Person,IP,F,0915,1255,8/19/25,11/28/25,LS,307,17,Jagadeesan,Krishnamurthy,jkrishnamurthy@usfca.edu,SC
+CS,514,01,40456,L,M,Object-Oriented Programming,Hybrid,IP,MW,0955,1140,8/19/25,12/3/25,LS,G12,15,Nancy,Stevens,montanez@usfca.edu,SC
+CS,514,01,40456,L,M,Object-Oriented Programming,Hybrid,RE,F,0955,1140,8/19/25,11/28/25,ONL,ONL,15,Nancy,Stevens,montanez@usfca.edu,SC
+CS,521,01,42588,L,M,Systems Programming,In-Person,IP,MW,1310,1455,8/19/25,12/3/25,HR,148,1,Paul,Haskell,phaskell@usfca.edu,SC
+CS,545,01,42589,L,M,Data Structures and Algorithms,In-Person,IP,MWF,1145,1250,8/19/25,12/3/25,MH,129,1,David-Guy,Brizan,dgbrizan@usfca.edu,SC
+CS,562,01,40457,L,M,Foundations of AI,In-Person,IP,MWF,1030,1135,8/19/25,12/3/25,MH,129,6,David-Guy,Brizan,dgbrizan@usfca.edu,SC
+CS,601,01,40458,L,M,Principles SW Development,In-Person,IP,TR,0955,1140,8/19/25,12/2/25,HR,148,19,Olga,Karpenko,okarpenko@usfca.edu,SC
+CS,601,02,40459,L,M,Principles SW Development,In-Person,IP,TR,1245,1430,8/19/25,12/2/25,HR,148,18,Olga,Karpenko,okarpenko@usfca.edu,SC
+CS,601L,01,42098,B,ODP,Principles SW Development Lab,Online Synchronous,RE,F,1400,1530,8/19/25,11/28/25,ONL,ONL,19,Olga,Karpenko,okarpenko@usfca.edu,SC
+CS,601L,02,42099,B,ODP,Principles SW Development Lab,Online Synchronous,RE,F,1600,1730,8/19/25,11/28/25,ONL,ONL,18,Olga,Karpenko,okarpenko@usfca.edu,SC
+CS,603,01,40460,L,M,Algorithms,Hybrid,IP,W,1405,1550,8/19/25,12/3/25,LS,307,21,Ellen,Veomett,eveomett@usfca.edu,SC
+CS,603,01,40460,L,M,Algorithms,Hybrid,RE,F,1405,1550,8/19/25,11/28/25,ONL,ONL,21,Ellen,Veomett,eveomett@usfca.edu,SC
+CS,603,02,40461,L,M,Algorithms,Hybrid,IP,W,1210,1355,8/19/25,12/3/25,LS,G12,22,Ellen,Veomett,eveomett@usfca.edu,SC
+CS,603,02,40461,L,M,Algorithms,Hybrid,RE,F,1210,1355,8/19/25,11/28/25,ONL,ONL,22,Ellen,Veomett,eveomett@usfca.edu,SC
+CS,686,01,42623,L,M,SpTp: Game Dev with Unity,In-Person,IP,R,1635,1820,8/19/25,11/27/25,HR,148,4,Theodore,Bisson,tabisson@usfca.edu,SC
+CS,686,02,40463,L1,M,SpTp: Natural Language Process,In-Person,IP,MWF,1145,1250,8/19/25,12/3/25,LM,244B,21,Kristin,Jones,kjones12@usfca.edu,SC
+CS,686,03,42158,L2,M,SpTp: Career Prep,In-Person,IP,R,1830,2015,8/19/25,11/27/25,LS,307,8,Jon,Rahoi,jsrahoi@usfca.edu,SC
+CS,686,04,40465,L3,M,SpTp: Program Synthesis,In-Person,IP,TR,1635,1820,8/19/25,12/2/25,LS,307,6,Mehmet,Emre,memre@usfca.edu,SC
+CS,686,05,40466,L4,M,SpTp: Cloud Computing,In-Person,IP,MW,1415,1600,8/19/25,12/3/25,ED,103,20,Mario,Lim Kam,mlim3@usfca.edu,SC
+CS,686,06,41786,L,M,SpTp:Ethical Trustworthy AI,In-Person,IP,TR,1245,1430,8/19/25,9/10/25,LM,350,5,Dragutin,Petkovic,dpetkovic@usfca.edu,SC
+CS,686,06,41786,L,M,SpTp:Ethical Trustworthy AI,In-Person,IP,TR,1245,1430,9/11/25,12/2/25,LME,1225,5,Dragutin,Petkovic,dpetkovic@usfca.edu,SC
+CS,690,01,40467,L,M,Master's Project,In-Person,IP,TR,1440,1625,8/19/25,12/2/25,LS,209,19,Olga,Karpenko,okarpenko@usfca.edu,SC
+CS,690,02,40468,L,M,Master's Project,In-Person,IP,MW,1645,1825,8/19/25,12/3/25,LS,G12,19,Mario,Lim Kam,mlim3@usfca.edu,SC
+CS,695,01,42157,FWK,M,Practicum Study,In-Person,IP,,,,8/19/25,12/3/25,,,9,Matthew,Malensek,mmalensek@usfca.edu,SC
+CS,698,58,42692,I,M,Distributed Systems,In-Person,IP,,,,8/19/25,12/11/25,TBA,TBA,1,Matthew,Malensek,mmalensek@usfca.edu,SC
+CS,698,59,42693,I,M,Distributed Systems,In-Person,IP,,,,8/19/25,12/11/25,TBA,TBA,1,Matthew,Malensek,mmalensek@usfca.edu,SC
+CS,698,60,42694,I,M,Distributed Systems,In-Person,IP,,,,8/19/25,12/11/25,TBA,TBA,1,Matthew,Malensek,mmalensek@usfca.edu,SC
+CS,698,61,42695,I,M,Distributed Systems,In-Person,IP,,,,8/19/25,12/11/25,TBA,TBA,1,Matthew,Malensek,mmalensek@usfca.edu,SC
+CS,698,62,42712,I,M,Master's Thesis I,In-Person,IP,,,,8/19/25,12/11/25,TBA,TBA,1,Mehmet,Emre,memre@usfca.edu,SC
+ENGR,021,01,41878,STU,M,Prototyping Fundamentals,In-Person,IP,W,1400,1700,8/19/25,12/3/25,HR,150,11,Sean,Olson,solson3@usfca.edu,SC
+ENGR,021,02,41879,STU,M,Prototyping Fundamentals,In-Person,IP,T,1630,1930,8/19/25,12/2/25,HR,150,9,Sean,Olson,solson3@usfca.edu,SC
+ENGR,021,03,41880,STU,M,Prototyping Fundamentals,In-Person,IP,F,1400,1700,8/19/25,11/28/25,HR,150,11,Sean,Olson,solson3@usfca.edu,SC
+ENGR,101,01,41881,SEM,M,Entering Engineering,In-Person,IP,M,1415,1555,8/19/25,12/1/25,HR,435,29,Lauren,Sassoubre,lsassoubre@usfca.edu,SC
+ENGR,110,01,40548,STU,M,Project & Design I,In-Person,IP,R,1440,1625,8/19/25,11/27/25,ED,101,32,Hana,Mori,hmori2@usfca.edu,SC
+ENGR,110,01,40548,STU,M,Project & Design I,In-Person,IP,T,1440,1625,8/19/25,12/2/25,HR,150,32,Hana,Mori,hmori2@usfca.edu,SC
+ENGR,234,01,40549,L,M,Sensors through History,In-Person,IP,TR,1000,1200,8/19/25,12/2/25,HR,150,26,Gennifer,Smith,gsmith5@usfca.edu,SC
+ENGR,234L,01,42178,B,M,Sensors through History Lab,In-Person,IP,TR,0900,0950,8/19/25,12/2/25,HR,150,15,Gennifer,Smith,gsmith5@usfca.edu,SC
+ENGR,234L,02,42041,B,M,Sensors through History Lab,In-Person,IP,TR,0900,0950,8/19/25,12/2/25,HR,150,11,Gennifer,Smith,gsmith5@usfca.edu,SC
+ENGR,244,01,40550,L,M,Intro/Construction Materials,In-Person,IP,TR,0955,1140,8/19/25,12/2/25,ED,102,17,Hana,Mori,hmori2@usfca.edu,SC
+ENGR,262,01,40551,L,M,Intro to Digital Electronics,In-Person,IP,TR,1245,1430,8/19/25,12/2/25,LS,G07,17,Moses,Won,mwon2@usfca.edu,SC
+ENGR,262L,01,40557,B,M,Intro to Digital Electro Lab,In-Person,IP,T,1440,1625,8/19/25,12/2/25,LS,G07,17,Moses,Won,mwon2@usfca.edu,SC
+ENGR,301,01,40552,L,M,Applied Linear Algebra,In-Person,IP,MW,1450,1635,8/19/25,12/3/25,HR,136,21,Akshay Bhimesh,Pattabi,apattabi@usfca.edu,SC
+ENGR,303,01,40553,L,M,Engineering Computation II,In-Person,IP,F,1450,1635,8/19/25,11/28/25,HR,136,21,Akshay Bhimesh,Pattabi,apattabi@usfca.edu,SC
+ENGR,362,01,40555,L,M,Signals & Systems,In-Person,IP,MWF,1145,1250,8/19/25,12/3/25,KA,211,11,Akshay Bhimesh,Pattabi,apattabi@usfca.edu,SC
+ENGR,362L,01,40558,B,M,Signals and Systems Lab,In-Person,IP,MWF,1300,1405,8/19/25,12/3/25,KA,211,11,Akshay Bhimesh,Pattabi,apattabi@usfca.edu,SC
+ENGR,410,01,40556,CAP,M,Project & Design Capstone I,In-Person,IP,R,1440,1625,8/19/25,11/27/25,HR,150,21,Johnathan,Cromwell,jcromwell@usfca.edu,SC
+MATH,101,01,40706,L,M,Elementary Statistics,In-Person,IP,MWF,1145,1250,8/19/25,12/3/25,LM,365,33,Stephen,Yeung,syeung3@usfca.edu,SC
+MATH,101,02,40707,L,M,Elementary Statistics,In-Person,IP,MWF,1300,1405,8/19/25,12/3/25,LM,365,32,Stephen,Yeung,syeung3@usfca.edu,SC
+MATH,101,03,40708,L,M,Elementary Statistics,In-Person,IP,T,1440,1625,11/11/25,11/11/25,ED,110,34,Olivia,Mah,ommah@usfca.edu,SC
+MATH,101,03,40708,L,M,Elementary Statistics,In-Person,IP,TR,1440,1625,8/19/25,9/29/25,ED,110,34,Olivia,Mah,ommah@usfca.edu,SC
+MATH,101,03,40708,L,M,Elementary Statistics,In-Person,IP,TR,1440,1625,9/30/25,12/2/25,CO,214,34,Olivia,Mah,ommah@usfca.edu,SC
+MATH,101,04,40709,L,M,Elementary Statistics,In-Person,IP,T,1635,1820,11/11/25,11/11/25,ED,110,33,Olivia,Mah,ommah@usfca.edu,SC
+MATH,101,04,40709,L,M,Elementary Statistics,In-Person,IP,TR,1635,1820,8/19/25,9/29/25,ED,110,33,Olivia,Mah,ommah@usfca.edu,SC
+MATH,101,04,40709,L,M,Elementary Statistics,In-Person,IP,TR,1635,1820,9/30/25,12/2/25,CO,214,33,Olivia,Mah,ommah@usfca.edu,SC
+MATH,102,01,40710,L,M,Biostatistics,In-Person,IP,MW,1450,1630,8/19/25,12/3/25,LS,210,20,Van,Tran,vtran3@usfca.edu,SC
+MATH,102,02,40711,L,M,Biostatistics,In-Person,IP,MW,1645,1825,8/19/25,12/3/25,LS,210,9,Van,Tran,vtran3@usfca.edu,SC
+MATH,104,01,40712,L,M,Algebra for Business & Science,In-Person,IP,MW,1300,1350,8/19/25,12/3/25,ED,110,38,Dennis,Schlief,dschlief@usfca.edu,SC
+MATH,105,01,40713,L,M,Mathematics for Educators,In-Person,IP,TR,1440,1625,8/19/25,12/2/25,HR,435,29,Kenneth,Harrington,harringtonk@usfca.edu,SC
+MATH,106,01,40714,L,M,Business Statistics,In-Person,IP,MWF,0915,1020,8/19/25,12/3/25,LM,244B,34,Stephen,Yeung,syeung3@usfca.edu,SC
+MATH,106,02,40715,L,M,Business Statistics,In-Person,IP,MWF,1415,1520,8/19/25,12/3/25,ED,110,35,Dennis,Schlief,dschlief@usfca.edu,SC
+MATH,106,03,40716,L,M,Business Statistics,In-Person,IP,MWF,1530,1635,8/19/25,12/3/25,ED,110,35,Dennis,Schlief,dschlief@usfca.edu,SC
+MATH,106,04,40717,L,M,Business Statistics,In-Person,IP,TR,1440,1625,8/19/25,12/2/25,ED,203,37,Mary,Halloran,mhalloran@usfca.edu,SC
+MATH,106,05,40718,L,M,Business Statistics,In-Person,IP,TR,1635,1820,8/19/25,12/2/25,HR,435,34,Kenneth,Harrington,harringtonk@usfca.edu,SC
+MATH,108,01,40719,L,M,Precalculus,In-Person,IP,MWF,0915,1020,8/19/25,12/3/25,LM,343,24,Jason,Meintjes,jmeintjes@usfca.edu,SC
+MATH,108,02,40720,L,M,Precalculus,In-Person,IP,TR,0955,1140,8/19/25,12/2/25,LS,210,19,Renee,Hubert,brunelle@usfca.edu,SC
+MATH,108,03,42488,L,M,Precalculus,In-Person,IP,TR,1635,1820,8/19/25,12/2/25,LS,210,10,Renee,Hubert,brunelle@usfca.edu,SC
+MATH,109,01,40721,L,M,Calculus & Analytic Geom I,In-Person,IP,MWF,1300,1405,8/19/25,12/3/25,LS,210,18,Cornelia,Van Cott,cvancott@usfca.edu,SC
+MATH,109,02,40722,L,M,Calculus & Analytic Geom I,In-Person,IP,MWF,1030,1135,8/19/25,12/3/25,LS,210,15,Cornelia,Van Cott,cvancott@usfca.edu,SC
+MATH,109,03,40723,L,M,Calculus & Analytic Geom I,In-Person,IP,TR,1245,1430,8/19/25,12/2/25,LS,209,14,Renee,Hubert,brunelle@usfca.edu,SC
+MATH,110,01,40725,L,M,Calculus & Analytic Geom II,In-Person,IP,TR,0955,1140,8/19/25,12/2/25,ED,101,20,Samuel,Roven,smroven@usfca.edu,SC
+MATH,110,02,40726,L,M,Calculus & Analytic Geom II,In-Person,IP,TR,1245,1430,8/19/25,12/2/25,LS,210,29,Samuel,Roven,smroven@usfca.edu,SC
+MATH,201,01,40727,L,M,Discrete Mathematics,In-Person,IP,TR,0955,1140,8/19/25,12/2/25,LME,1223,17,Deborah,Damon,dldamon@usfca.edu,SC
+MATH,201,02,40728,L,M,Discrete Mathematics,In-Person,IP,TR,1245,1430,8/19/25,12/2/25,ED,110,21,Deborah,Damon,dldamon@usfca.edu,SC
+MATH,202,01,40729,L,M,Linear Algebra & Probability,In-Person,IP,MWF,1145,1250,8/19/25,12/3/25,LM,352,15,Jason,Meintjes,jmeintjes@usfca.edu,SC
+MATH,202,02,40730,L,M,Linear Algebra & Probability,In-Person,IP,MWF,1300,1405,8/19/25,12/3/25,LM,352,19,Jason,Meintjes,jmeintjes@usfca.edu,SC
+MATH,211,01,40731,L,M,Calculus & Analytic Geom III,In-Person,IP,MWF,0915,1020,8/19/25,12/3/25,LS,209,26,Stephen,Trettel,strettel@usfca.edu,SC
+MATH,230,01,40733,L,M,Elementary Linear Algebra,In-Person,IP,MWF,1145,1250,8/19/25,12/3/25,KA,367,16,Stephen,Trettel,strettel@usfca.edu,SC
+MATH,314,01,40734,SEM,M,Mathematical Circles,In-Person,IP,TR,1440,1625,8/19/25,12/2/25,LS,210,19,Samuel,Roven,smroven@usfca.edu,SC
+MATH,350,01,40735,L,M,Math Colloquium,In-Person,IP,W,1530,1635,8/19/25,12/3/25,CO,107,6,Daniel,Jerison,dcjerison@usfca.edu,SC
+MATH,360,01,40736,L,M,Probability & Statistics,In-Person,IP,TR,0955,1140,8/19/25,12/2/25,LS,209,19,Stephen,Devlin,smdevlin@usfca.edu,SC
+MATH,370,01,40737,L,M,Probability with Applications,In-Person,IP,MWF,1300,1405,8/19/25,12/3/25,LS,209,23,Daniel,Jerison,dcjerison@usfca.edu,SC
+MATH,372,01,40738,L,M,Linear Regression,In-Person,IP,MWF,1145,1250,8/19/25,12/3/25,LS,210,16,James,Wilson,jdwilson4@usfca.edu,SC
+MATH,398,78,42720,I,M,Math Colloquium Ind. Study,In-Person,IP,,,,8/19/25,12/11/25,TBA,TBA,1,Daniel,Jerison,dcjerison@usfca.edu,SC
+MATH,435,01,40739,L,M,Modern Algebra,In-Person,IP,MWF,0915,1020,8/19/25,12/3/25,LS,210,8,Cornelia,Van Cott,cvancott@usfca.edu,SC
+MATH,501,01,40740,L,M,Discrete Math,In-Person,IP,MWF,1145,1250,8/19/25,12/3/25,LS,209,12,Daniel,Jerison,dcjerison@usfca.edu,SC
+PHYS,100,01,40888,L,M,Introductory Physics I,In-Person,IP,TR,0955,1110,8/19/25,12/2/25,HR,G56,47,Milka,Nikolic,mnikolic@usfca.edu,SC
+PHYS,100,02,40889,L,M,Introductory Physics I,In-Person,IP,TR,1245,1400,8/19/25,12/2/25,HR,G56,89,Milka,Nikolic,mnikolic@usfca.edu,SC
+PHYS,100L,11,40898,B,M,Laboratory,In-Person,IP,M,1330,1615,8/19/25,12/1/25,HR,G74,17,Marcelo,Camperi,camperi@usfca.edu,SC
+PHYS,100L,12,40899,B,M,Laboratory,In-Person,IP,T,0955,1240,8/19/25,12/2/25,HR,G74,17,Polin,Yadak,pyadak@usfca.edu,SC
+PHYS,100L,13,40900,B,M,Laboratory,In-Person,IP,T,1440,1725,8/19/25,12/2/25,HR,G74,18,Seth,Foreman,sforeman@usfca.edu,SC
+PHYS,100L,14,40901,B,M,Laboratory,In-Person,IP,W,0930,1215,8/19/25,12/3/25,HR,G74,14,Andrew,Fittingoff,ahfittingoff@usfca.edu,SC
+PHYS,100L,15,40902,B,M,Laboratory,In-Person,IP,W,1330,1615,8/19/25,12/3/25,HR,G74,18,Marcelo,Camperi,camperi@usfca.edu,SC
+PHYS,100L,16,40903,B,M,Laboratory,In-Person,IP,R,0955,1240,8/19/25,11/27/25,HR,G74,18,Aaron,White,adwhite4@usfca.edu,SC
+PHYS,100L,17,40904,B,M,Laboratory,In-Person,IP,R,1440,1725,8/19/25,11/27/25,HR,G74,18,Aaron,White,adwhite4@usfca.edu,SC
+PHYS,100L,18,40905,B,M,Laboratory,In-Person,IP,F,0930,1215,8/19/25,11/28/25,HR,G74,16,Aaron,White,adwhite4@usfca.edu,SC
+PHYS,120,01,40890,L,M,Astronomy: Earth/Cosmos,In-Person,IP,MW,1645,1800,8/19/25,12/3/25,HR,G56,27,Xiaosheng,Huang,xhuang22@usfca.edu,SC
+PHYS,120,02,40891,L,M,Astronomy: Earth/Cosmos,In-Person,IP,TR,1635,1750,8/19/25,12/2/25,HR,G56,37,Horacio,Camblong,camblongh@usfca.edu,SC
+PHYS,120L,11,40906,B,M,Laboratory,In-Person,IP,M,1220,1405,8/19/25,12/1/25,HR,G36,15,Minhua,Zhu,mzhu7@usfca.edu,SC
+PHYS,120L,12,40907,B,M,Laboratory,In-Person,IP,T,1200,1345,8/19/25,12/2/25,HR,G36,17,Minhua,Zhu,mzhu7@usfca.edu,SC
+PHYS,120L,13,40908,B,M,Laboratory,In-Person,IP,T,1415,1600,8/19/25,12/2/25,HR,G36,17,Horacio,Camblong,camblongh@usfca.edu,SC
+PHYS,120L,14,40909,B,M,Laboratory,In-Person,IP,W,1220,1405,8/19/25,12/3/25,HR,G36,15,Andrew,Fittingoff,ahfittingoff@usfca.edu,SC
+PHYS,130,01,40892,L,M,Concepts in Physics,In-Person,IP,TR,1510,1625,8/19/25,12/2/25,HR,136,28,Brandon,Brown,brownb@usfca.edu,SC
+PHYS,130L,11,40910,B,M,Laboratory,In-Person,IP,F,0945,1130,8/19/25,11/28/25,LS,G09,16,Hana,Mori,hmori2@usfca.edu,SC
+PHYS,130L,12,40911,B,M,Laboratory,In-Person,IP,F,1230,1415,8/19/25,11/28/25,LS,G09,12,Hana,Mori,hmori2@usfca.edu,SC
+PHYS,151,01,40893,L,M,Physics for Engineers II,In-Person,IP,TR,1440,1625,8/19/25,12/2/25,HR,G56,25,Gennifer,Smith,gsmith5@usfca.edu,SC
+PHYS,151L,11,40912,B,M,Physics for Engineers II Lab,In-Person,IP,W,0900,1140,8/19/25,12/3/25,LS,G09,12,Gennifer,Smith,gsmith5@usfca.edu,SC
+PHYS,151L,12,40913,B,M,Physics for Engineers II Lab,In-Person,IP,W,1300,1545,8/19/25,12/3/25,LS,G09,13,Aaron,White,adwhite4@usfca.edu,SC
+PHYS,330,01,40895,L,M,Quantum Mechanics,In-Person,IP,TR,1830,2015,8/19/25,12/2/25,HR,G56,18,Horacio,Camblong,camblongh@usfca.edu,SC
+PHYS,340,01,40896,L,M,Optics,In-Person,IP,TR,0955,1140,8/19/25,12/2/25,HR,435,13,Seth,Foreman,sforeman@usfca.edu,SC
+PHYS,350,01,40897,SEM,M,Physics Colloquium,In-Person,IP,R,1440,1625,8/19/25,11/27/25,CO,107,17,Seth,Foreman,sforeman@usfca.edu,SC
